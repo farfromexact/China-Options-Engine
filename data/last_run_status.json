@@ -1,8 +1,10 @@
 {
-  "run_date": "2026-11-27",
+  "run_date": "2026-11-30",
   "trade_date": "2026-11-27",
-  "generated_at": "2026-11-27T17:21:26.152773+08:00",
+  "generated_at": "2026-11-30T17:16:39.412496+08:00",
   "data_fresh": true,
+  "published": false,
+  "outcome": "already_current",
   "cffex_eod": {
     "status": "ok",
     "trade_date": "20261127",
@@ -39,14 +41,10 @@
     "requested_trade_date": "2026-11-27",
     "resolved_trade_date": "2026-11-27"
   },
-  "official_quote_matches": 742,
-  "total_chain_quotes": 742,
-  "official_quote_match_coverage": 1.0,
-  "official_unmatched_active_symbols": 0,
-  "official_unmatched_active_sample": [],
+  "restored_latest_date": "2026-11-27",
   "futures_linkage": {
     "status": "ok",
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-30",
     "trade_date": "2026-11-27",
     "records": 16,
     "products": [
