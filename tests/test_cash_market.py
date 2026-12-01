@@ -1,8 +1,12 @@
 from __future__ import annotations
 
 import unittest
+from datetime import date, datetime, timezone
+from pathlib import Path
+from unittest.mock import patch
 
 from cash_market import (
+    collect_cash_market,
     enrich_futures_with_cash_market,
     parse_eastmoney_share_payload,
     parse_tencent_quote_text,
@@ -97,6 +101,54 @@ class CashMarketTests(unittest.TestCase):
         )
         self.assertEqual(parsed["share_field"], "f85_float_shares_fallback")
         self.assertEqual(parsed["total_shares"], 1000000000)
+
+    def test_collect_rejects_wrong_or_missing_quote_dates(self) -> None:
+        day = date(2026, 11, 27)
+        quotes = {
+            "sh000300": {"close": 4114.32, "quote_timestamp_raw": "20261130161409"},
+            "sh000016": {"close": 2834.68, "quote_timestamp_raw": "20261127161427"},
+            "sh510300": {"close": 4.11, "listed_shares": 1000},
+        }
+        monday = datetime(2026, 11, 30, 8, tzinfo=timezone.utc).timestamp()
+        with (
+            patch("cash_market.fetch_tencent_quotes", return_value=(quotes, {})),
+            patch("cash_market.fetch_etf_shares", return_value=(
+                {"total_shares": 1000, "quote_epoch": monday}, {},
+            )),
+            patch("cash_market._load_previous_cash_market", return_value=None),
+        ):
+            cash = collect_cash_market(day, Path("unused"))
+
+        self.assertEqual(cash["status"], "partial")
+        self.assertTrue(any("sh000300" in error for error in cash["errors"]))
+        self.assertIsNone(cash["reference_etfs"]["510300"]["share_change"])
+        self.assertIsNone(cash["reference_etfs"]["510300"]["estimated_net_creation_redemption_cny"])
+        self.assertNotIn("total_shares", cash["reference_etfs"]["510300"])
+        summaries = {"IF": {"main_contract": {"close": 4075}},
+                     "IH": {"main_contract": {"close": 2836.4}}}
+        enrich_futures_with_cash_market(summaries, cash)
+        self.assertIsNone(summaries["IF"]["cash_basis_points"])
+        self.assertAlmostEqual(summaries["IH"]["cash_basis_points"], 1.72)
+
+    def test_collect_does_not_use_misdated_prior_etf_shares(self) -> None:
+        day = date(2026, 11, 30)
+        quotes = {"sh510300": {
+            "close": 4.11, "listed_shares": 1000, "quote_timestamp_raw": "20261130161500",
+        }}
+        prior = {"trade_date": "2026-11-27", "reference_etfs": {
+            "510300": {"total_shares": 900, "quote_timestamp_raw": "20261130161500",
+                       "share_source": "tencent_extended_quote"},
+        }}
+        with (
+            patch("cash_market.fetch_tencent_quotes", return_value=(quotes, {})),
+            patch("cash_market.fetch_etf_shares", side_effect=RuntimeError("unavailable")),
+            patch("cash_market._load_previous_cash_market", return_value=prior),
+        ):
+            cash = collect_cash_market(day, Path("unused"))
+
+        etf = cash["reference_etfs"]["510300"]
+        self.assertEqual(etf["total_shares"], 1000)
+        self.assertIsNone(etf["estimated_net_creation_redemption_cny"])
 
     def test_enrich_futures_with_true_cash_basis_and_etf_flow(self) -> None:
         futures = {

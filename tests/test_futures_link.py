@@ -5,6 +5,7 @@ import shutil
 import unittest
 from datetime import date, datetime
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from uuid import uuid4
 
@@ -19,6 +20,37 @@ class FrozenDateTime(datetime):
 
 
 class FuturesLinkTests(unittest.TestCase):
+    def test_already_current_never_relinks_existing_snapshot(self) -> None:
+        for run_day in (date(2026, 11, 27), date(2026, 11, 30)):
+            with self.subTest(run_day=run_day), TemporaryDirectory() as directory:
+                root = Path(directory)
+                status = root / "last_run_status.json"
+                status.write_text(json.dumps({"outcome": "already_current", "published": False}))
+                latest, radar = root / "latest.json", root / "radar_latest.json"
+                snapshot_dir = root / "snapshots"
+                snapshot_dir.mkdir()
+                snapshot = snapshot_dir / "2026-11-27.json"
+                files = (latest, radar, snapshot)
+                original = b'{"date":"2026-11-27","data_fresh":true}\n'
+                for file in files:
+                    file.write_bytes(original)
+                with (
+                    patch("futures_link.LATEST_PATH", latest),
+                    patch("futures_link.RADAR_LATEST_PATH", radar),
+                    patch("futures_link.STATUS_PATH", status),
+                    patch("futures_link.SNAPSHOT_DIR", snapshot_dir),
+                    patch("futures_link.datetime") as clock,
+                    patch("futures_link.parse_future_rows") as fetch_futures,
+                    patch("futures_link.collect_cash_market") as fetch_cash,
+                ):
+                    clock.now.return_value = datetime.combine(run_day, datetime.min.time())
+                    futures_link.main()
+                fetch_futures.assert_not_called()
+                fetch_cash.assert_not_called()
+                self.assertEqual(json.loads(status.read_text())["futures_linkage"]["status"], "skipped")
+                for file in files:
+                    self.assertEqual(file.read_bytes(), original)
+
     def test_main_writes_history_linkage_for_verified_history_products(self) -> None:
         source = json.loads(
             (Path("data") / "snapshots" / "2026-08-07.json").read_text(
@@ -43,6 +75,7 @@ class FuturesLinkTests(unittest.TestCase):
             patch("futures_link.STATUS_PATH", status_path),
             patch("futures_link.SNAPSHOT_DIR", snapshot_dir),
             patch("futures_link.datetime", FrozenDateTime),
+            patch("futures_link.collect_cash_market", return_value={"status": "missing"}),
             patch(
                 "futures_link.parse_future_rows",
                 return_value=(

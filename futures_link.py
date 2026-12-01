@@ -326,18 +326,27 @@ def main() -> None:
     except (TypeError, ValueError):
         trade_date = None
 
-    if not latest.get("data_fresh") or trade_date is None:
+    status = json.loads(STATUS_PATH.read_text(encoding="utf-8")) if STATUS_PATH.exists() else {}
+    reason = None
+    if status.get("published") is False:
+        # EOD restored an existing snapshot. Do not refresh or modify that snapshot.
+        reason = "EOD did not publish a new snapshot"
+    elif not latest.get("data_fresh") or trade_date is None:
+        reason = "latest option snapshot is not a verified fresh trade-date snapshot"
+    elif radar.get("date") != latest.get("date"):
+        reason = "option and radar snapshots have different trade dates"
+    if reason:
         update_status(
             {
                 "futures_linkage": {
                     "status": "skipped",
-                    "reason": "latest option snapshot is not a verified fresh trade-date snapshot",
+                    "reason": reason,
                     "run_date": run_date.isoformat(),
                     "snapshot_date": latest.get("date"),
                 }
             }
         )
-        print(json.dumps({"futures_linkage": "skipped", "reason": "option snapshot not fresh"}, ensure_ascii=False))
+        print(json.dumps({"futures_linkage": "skipped", "reason": reason}, ensure_ascii=False))
         return
 
     try:

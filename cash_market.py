@@ -279,6 +279,27 @@ def _load_previous_cash_market(snapshot_dir: Path, run_date: date) -> dict[str, 
     return None
 
 
+def _tencent_quote_matches_day(quote: Mapping[str, Any], day: date) -> bool:
+    timestamp = quote.get("quote_timestamp_raw")
+    return (
+        isinstance(timestamp, str)
+        and len(timestamp) in (8, 14)
+        and timestamp.isascii()
+        and timestamp.isdigit()
+        and timestamp[:8] == day.strftime("%Y%m%d")
+    )
+
+
+def _eastmoney_shares_match_day(shares: Mapping[str, Any], day: date) -> bool:
+    epoch = _num(shares.get("quote_epoch"))
+    if epoch is None:
+        return False
+    try:
+        return datetime.fromtimestamp(epoch, TZ_CN).date() == day
+    except (OverflowError, OSError, ValueError):
+        return False
+
+
 def _previous_etf_shares(previous: Mapping[str, Any] | None, code: str) -> float | None:
     if not isinstance(previous, Mapping):
         return None
@@ -288,7 +309,16 @@ def _previous_etf_shares(previous: Mapping[str, Any] | None, code: str) -> float
     payload = etfs.get(code)
     if not isinstance(payload, Mapping):
         return None
-    return _num(payload.get("total_shares"))
+    try:
+        previous_day = date.fromisoformat(str(previous.get("trade_date")))
+    except ValueError:
+        return None
+    matches_day = (
+        _eastmoney_shares_match_day(payload, previous_day)
+        if payload.get("share_source") == "eastmoney_fallback"
+        else _tencent_quote_matches_day(payload, previous_day)
+    )
+    return _num(payload.get("total_shares")) if matches_day else None
 
 
 def _shares_from_tencent_quote(etf_quote: Mapping[str, Any]) -> dict[str, Any] | None:
@@ -332,8 +362,15 @@ def collect_cash_market(run_date: date, snapshot_dir: Path) -> dict[str, Any]:
     etfs: dict[str, Any] = {}
     share_status: dict[str, Any] = {}
 
+    def same_day_quote(symbol: str) -> Mapping[str, Any]:
+        quote = quotes.get(symbol, {})
+        if quote and not _tencent_quote_matches_day(quote, run_date):
+            errors.append(f"{symbol}: quote timestamp {quote.get('quote_timestamp_raw')!r} does not match {run_date}")
+            return {}
+        return quote
+
     for future_product, ref in CASH_REFERENCE.items():
-        index_quote = quotes.get(ref["index_quote"], {})
+        index_quote = same_day_quote(ref["index_quote"])
         indices[ref["index_code"]] = {
             "future_product": future_product,
             "code": ref["index_code"],
@@ -341,7 +378,7 @@ def collect_cash_market(run_date: date, snapshot_dir: Path) -> dict[str, Any]:
             **index_quote,
         }
 
-        etf_quote = quotes.get(ref["etf_quote"], {})
+        etf_quote = same_day_quote(ref["etf_quote"])
         shares = _shares_from_tencent_quote(etf_quote)
         if shares is not None:
             share_status[ref["etf_code"]] = {
@@ -353,6 +390,8 @@ def collect_cash_market(run_date: date, snapshot_dir: Path) -> dict[str, Any]:
         else:
             try:
                 shares, status = fetch_etf_shares(session, ref["eastmoney_secid"])
+                if not _eastmoney_shares_match_day(shares, run_date):
+                    raise ValueError(f"quote epoch {shares.get('quote_epoch')!r} does not match {run_date}")
                 share_status[ref["etf_code"]] = {
                     **status,
                     "fallback_reason": "Tencent extended listed-share field unavailable or failed cross-check",
@@ -411,7 +450,7 @@ def collect_cash_market(run_date: date, snapshot_dir: Path) -> dict[str, Any]:
         1 for item in etfs.values() if _num(item.get("total_shares")) is not None
     )
     overall = "ok" if index_ok and share_ok_count == len(CASH_REFERENCE) else "partial"
-    if not quotes and share_ok_count == 0:
+    if not any(_num(item.get("close")) is not None for item in indices.values()) and share_ok_count == 0:
         overall = "missing"
 
     return {
