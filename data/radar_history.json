@@ -3,825 +3,15 @@
   "description": "Compact verified China index futures/options history for radar automation and dashboards.",
   "retention_sessions": 60,
   "record_count": 60,
-  "first_date": "2026-08-17",
-  "latest_date": "2026-12-08",
-  "updated_at": "2026-12-08T17:17:36.528676+08:00",
+  "first_date": "2026-08-18",
+  "latest_date": "2026-12-09",
+  "updated_at": "2026-12-09T17:20:41.502829+08:00",
   "records": [
-    {
-      "date": "2026-08-17",
-      "generated_at": "2026-08-17T17:26:53.084510+08:00",
-      "data_fresh": true,
-      "previous_date": null,
-      "data_quality": {
-        "record_origin": "scheduled_eod",
-        "option_price_basis": "cffex_official_settlement_fallback_close",
-        "option_chain": "ok",
-        "volume": "ok",
-        "official_eod_status": "ok",
-        "freshness": "fresh",
-        "freshness_method": "CFFEX official daily CSV existence and HO/IO/MO option rows",
-        "official_quote_matches": 732,
-        "total_chain_quotes": 732,
-        "official_quote_match_coverage": 1.0,
-        "futures_status": "ok",
-        "futures_records": 16,
-        "errors": []
-      },
-      "options": {
-        "HO": {
-          "expiries": [
-            {
-              "tenor_rank": 1,
-              "symbol": "HO2608",
-              "expiry": "2026-08-21",
-              "dte_calendar": 4,
-              "forward": 2937.8308737703774,
-              "metrics": {
-                "atm_iv": 0.15189954171895415,
-                "call25_iv": 0.17147377331799,
-                "put25_iv": 0.1560740832335431,
-                "call10_iv": 0.17147377331799,
-                "put10_iv": 0.1652369089390941,
-                "rr25": 0.015399690084446888,
-                "bf25": 0.011874386556812389,
-                "call_oi": 21888.0,
-                "put_oi": 15599.0,
-                "pcr_oi": 0.7126736111111112,
-                "call_volume": 12358.0,
-                "put_volume": 7847.0,
-                "pcr_volume": 0.6349732966499434,
-                "call_oi_change": -1764.0,
-                "put_oi_change": -431.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 2950.0,
-                    "abs_gamma_1pct": 381159785.67225605
-                  },
-                  {
-                    "strike": 2900.0,
-                    "abs_gamma_1pct": 246669790.8203522
-                  },
-                  {
-                    "strike": 3000.0,
-                    "abs_gamma_1pct": 179920882.11522955
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 2,
-              "symbol": "HO2609",
-              "expiry": "2026-09-18",
-              "dte_calendar": 32,
-              "forward": 2919.891852163528,
-              "metrics": {
-                "atm_iv": 0.1488297745948179,
-                "call25_iv": 0.15478844571125097,
-                "put25_iv": 0.15014984678315224,
-                "call10_iv": 0.18136916270728162,
-                "put10_iv": 0.16413750993920317,
-                "rr25": 0.0046385989280987305,
-                "bf25": 0.003639371652383705,
-                "call_oi": 20389.0,
-                "put_oi": 12620.0,
-                "pcr_oi": 0.6189612045710923,
-                "call_volume": 4570.0,
-                "put_volume": 2585.0,
-                "pcr_volume": 0.5656455142231948,
-                "call_oi_change": 296.0,
-                "put_oi_change": 588.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 2900.0,
-                    "abs_gamma_1pct": 107037706.66093284
-                  },
-                  {
-                    "strike": 3000.0,
-                    "abs_gamma_1pct": 99106071.90636027
-                  },
-                  {
-                    "strike": 2800.0,
-                    "abs_gamma_1pct": 61075171.101717666
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 3,
-              "symbol": "HO2610",
-              "expiry": "2026-10-16",
-              "dte_calendar": 60,
-              "forward": 2907.448937223762,
-              "metrics": {
-                "atm_iv": 0.14972438516092457,
-                "call25_iv": 0.1555846176045115,
-                "put25_iv": 0.1565568869217803,
-                "call10_iv": 0.1760006380663383,
-                "put10_iv": 0.17387521653899174,
-                "rr25": -0.0009722693172687924,
-                "bf25": 0.006346367102221334,
-                "call_oi": 1289.0,
-                "put_oi": 1179.0,
-                "pcr_oi": 0.9146625290923196,
-                "call_volume": 399.0,
-                "put_volume": 315.0,
-                "pcr_volume": 0.7894736842105263,
-                "call_oi_change": 78.0,
-                "put_oi_change": 92.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 2750.0,
-                    "abs_gamma_1pct": 4122763.1710360856
-                  },
-                  {
-                    "strike": 2900.0,
-                    "abs_gamma_1pct": 3725981.0705734026
-                  },
-                  {
-                    "strike": 3100.0,
-                    "abs_gamma_1pct": 3341680.31345338
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 4,
-              "symbol": "HO2612",
-              "expiry": "2026-12-18",
-              "dte_calendar": 123,
-              "forward": 2877.486485949338,
-              "metrics": {
-                "atm_iv": 0.161152944167114,
-                "call25_iv": 0.1732271651488737,
-                "put25_iv": 0.1641238151425032,
-                "call10_iv": 0.2104335299799678,
-                "put10_iv": 0.17880459963198614,
-                "rr25": 0.009103350006370498,
-                "bf25": 0.007522545978574435,
-                "call_oi": 9793.0,
-                "put_oi": 7470.0,
-                "pcr_oi": 0.7627897477790259,
-                "call_volume": 229.0,
-                "put_volume": 120.0,
-                "pcr_volume": 0.5240174672489083,
-                "call_oi_change": 37.0,
-                "put_oi_change": -56.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 3000.0,
-                    "abs_gamma_1pct": 27554680.76364998
-                  },
-                  {
-                    "strike": 2800.0,
-                    "abs_gamma_1pct": 23070784.242042683
-                  },
-                  {
-                    "strike": 2900.0,
-                    "abs_gamma_1pct": 19899760.475077577
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        "IO": {
-          "expiries": [
-            {
-              "tenor_rank": 1,
-              "symbol": "IO2608",
-              "expiry": "2026-08-21",
-              "dte_calendar": 4,
-              "forward": 4730.613250404113,
-              "metrics": {
-                "atm_iv": 0.16826862416987062,
-                "call25_iv": 0.17231371547297575,
-                "put25_iv": 0.1855162060649512,
-                "call10_iv": 0.1786217010203202,
-                "put10_iv": 0.20364719979963275,
-                "rr25": -0.013202490591975452,
-                "bf25": 0.010646336599092837,
-                "call_oi": 46152.0,
-                "put_oi": 37427.0,
-                "pcr_oi": 0.8109507713641879,
-                "call_volume": 47396.0,
-                "put_volume": 32350.0,
-                "pcr_volume": 0.6825470503839987,
-                "call_oi_change": -6919.0,
-                "put_oi_change": -85.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 4700.0,
-                    "abs_gamma_1pct": 1167659924.97129
-                  },
-                  {
-                    "strike": 4750.0,
-                    "abs_gamma_1pct": 673528427.112012
-                  },
-                  {
-                    "strike": 4800.0,
-                    "abs_gamma_1pct": 624214391.0411175
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 2,
-              "symbol": "IO2609",
-              "expiry": "2026-09-18",
-              "dte_calendar": 32,
-              "forward": 4701.4047154574855,
-              "metrics": {
-                "atm_iv": 0.16411401117242636,
-                "call25_iv": 0.16197623797722024,
-                "put25_iv": 0.17293587798909227,
-                "call10_iv": 0.1684001045437979,
-                "put10_iv": 0.19789906946241026,
-                "rr25": -0.010959640011872024,
-                "bf25": 0.003342046810729915,
-                "call_oi": 44173.0,
-                "put_oi": 28732.0,
-                "pcr_oi": 0.6504425780454124,
-                "call_volume": 20073.0,
-                "put_volume": 10920.0,
-                "pcr_volume": 0.5440143476311463,
-                "call_oi_change": 1259.0,
-                "put_oi_change": 1429.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 4700.0,
-                    "abs_gamma_1pct": 293332287.8135679
-                  },
-                  {
-                    "strike": 4600.0,
-                    "abs_gamma_1pct": 244351020.78229934
-                  },
-                  {
-                    "strike": 4800.0,
-                    "abs_gamma_1pct": 189793217.7768007
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 3,
-              "symbol": "IO2610",
-              "expiry": "2026-10-16",
-              "dte_calendar": 60,
-              "forward": 4680.305225770163,
-              "metrics": {
-                "atm_iv": 0.15985022694884998,
-                "call25_iv": 0.16734690605144376,
-                "put25_iv": 0.16991967981035366,
-                "call10_iv": 0.19083170986388046,
-                "put10_iv": 0.1992266857705041,
-                "rr25": -0.0025727737589099076,
-                "bf25": 0.008783065982048727,
-                "call_oi": 2826.0,
-                "put_oi": 7217.0,
-                "pcr_oi": 2.5537862703467797,
-                "call_volume": 1151.0,
-                "put_volume": 1280.0,
-                "pcr_volume": 1.112076455256299,
-                "call_oi_change": 99.0,
-                "put_oi_change": 690.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 4700.0,
-                    "abs_gamma_1pct": 11976338.964197472
-                  },
-                  {
-                    "strike": 4250.0,
-                    "abs_gamma_1pct": 11291012.94879111
-                  },
-                  {
-                    "strike": 4650.0,
-                    "abs_gamma_1pct": 10904528.8092088
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 4,
-              "symbol": "IO2612",
-              "expiry": "2026-12-18",
-              "dte_calendar": 123,
-              "forward": 4625.344604742859,
-              "metrics": {
-                "atm_iv": 0.17028097683739823,
-                "call25_iv": 0.1867910247104551,
-                "put25_iv": 0.17748230649328928,
-                "call10_iv": 0.2120226289330515,
-                "put10_iv": 0.20208875654591263,
-                "rr25": 0.009308718217165834,
-                "bf25": 0.01185568876447396,
-                "call_oi": 19170.0,
-                "put_oi": 11076.0,
-                "pcr_oi": 0.5777777777777777,
-                "call_volume": 1213.0,
-                "put_volume": 959.0,
-                "pcr_volume": 0.7906018136850783,
-                "call_oi_change": 133.0,
-                "put_oi_change": -71.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 4500.0,
-                    "abs_gamma_1pct": 57987233.69414315
-                  },
-                  {
-                    "strike": 4700.0,
-                    "abs_gamma_1pct": 43755346.07302405
-                  },
-                  {
-                    "strike": 4600.0,
-                    "abs_gamma_1pct": 40401703.63538422
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        "MO": {
-          "expiries": [
-            {
-              "tenor_rank": 1,
-              "symbol": "MO2608",
-              "expiry": "2026-08-21",
-              "dte_calendar": 4,
-              "forward": 7948.007891059521,
-              "metrics": {
-                "atm_iv": 0.2725324972258073,
-                "call25_iv": 0.27719413218776834,
-                "put25_iv": 0.27108106331691645,
-                "call10_iv": 0.2770965396892276,
-                "put10_iv": 0.2978183769410952,
-                "rr25": 0.00611306887085189,
-                "bf25": 0.0016051005265350637,
-                "call_oi": 105430.0,
-                "put_oi": 100721.0,
-                "pcr_oi": 0.9553352935597078,
-                "call_volume": 182779.0,
-                "put_volume": 166790.0,
-                "pcr_volume": 0.9125227734039468,
-                "call_oi_change": -16081.0,
-                "put_oi_change": -196.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 8000.0,
-                    "abs_gamma_1pct": 1530982060.7919254
-                  },
-                  {
-                    "strike": 7800.0,
-                    "abs_gamma_1pct": 1315845668.1286793
-                  },
-                  {
-                    "strike": 7900.0,
-                    "abs_gamma_1pct": 1110520983.9855273
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 2,
-              "symbol": "MO2609",
-              "expiry": "2026-09-18",
-              "dte_calendar": 32,
-              "forward": 7870.887421796141,
-              "metrics": {
-                "atm_iv": 0.24817417099634514,
-                "call25_iv": 0.24083099748025477,
-                "put25_iv": 0.26788639779538875,
-                "call10_iv": 0.2472956457869528,
-                "put10_iv": 0.3072227327121246,
-                "rr25": -0.02705540031513398,
-                "bf25": 0.006184526641476618,
-                "call_oi": 85402.0,
-                "put_oi": 70147.0,
-                "pcr_oi": 0.8213742066930517,
-                "call_volume": 59357.0,
-                "put_volume": 46037.0,
-                "pcr_volume": 0.7755951277861078,
-                "call_oi_change": 2216.0,
-                "put_oi_change": 5482.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 8000.0,
-                    "abs_gamma_1pct": 714999297.397747
-                  },
-                  {
-                    "strike": 7800.0,
-                    "abs_gamma_1pct": 357483153.4088141
-                  },
-                  {
-                    "strike": 7600.0,
-                    "abs_gamma_1pct": 287198333.2009069
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 3,
-              "symbol": "MO2610",
-              "expiry": "2026-10-16",
-              "dte_calendar": 60,
-              "forward": 7821.591989723045,
-              "metrics": {
-                "atm_iv": 0.233193022317551,
-                "call25_iv": 0.22867363956985073,
-                "put25_iv": 0.25938374613778176,
-                "call10_iv": 0.23196779029619816,
-                "put10_iv": 0.3058284574811154,
-                "rr25": -0.030710106567931023,
-                "bf25": 0.010835670536265218,
-                "call_oi": 6234.0,
-                "put_oi": 11630.0,
-                "pcr_oi": 1.8655758742380495,
-                "call_volume": 2958.0,
-                "put_volume": 3549.0,
-                "pcr_volume": 1.1997971602434077,
-                "call_oi_change": 440.0,
-                "put_oi_change": 1246.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 8000.0,
-                    "abs_gamma_1pct": 31491999.824562818
-                  },
-                  {
-                    "strike": 7800.0,
-                    "abs_gamma_1pct": 29342180.894377597
-                  },
-                  {
-                    "strike": 7400.0,
-                    "abs_gamma_1pct": 28019321.45009011
-                  }
-                ]
-              }
-            },
-            {
-              "tenor_rank": 4,
-              "symbol": "MO2612",
-              "expiry": "2026-12-18",
-              "dte_calendar": 123,
-              "forward": 7668.721271108046,
-              "metrics": {
-                "atm_iv": 0.23862060412324204,
-                "call25_iv": 0.24521148824412808,
-                "put25_iv": 0.25932714786981625,
-                "call10_iv": 0.27703985455909075,
-                "put10_iv": 0.30440013100481894,
-                "rr25": -0.01411565962568817,
-                "bf25": 0.013648713933730128,
-                "call_oi": 34469.0,
-                "put_oi": 22042.0,
-                "pcr_oi": 0.639473149786765,
-                "call_volume": 6472.0,
-                "put_volume": 3250.0,
-                "pcr_volume": 0.5021631644004945,
-                "call_oi_change": -107.0,
-                "put_oi_change": 67.0,
-                "volume_oi_coverage": 1.0,
-                "gamma_peaks": [
-                  {
-                    "strike": 8000.0,
-                    "abs_gamma_1pct": 106631541.17160046
-                  },
-                  {
-                    "strike": 7600.0,
-                    "abs_gamma_1pct": 87959692.24757366
-                  },
-                  {
-                    "strike": 7800.0,
-                    "abs_gamma_1pct": 84622014.02326065
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "futures": {
-        "IH": {
-          "main_contract": {
-            "symbol": "IH2609",
-            "contract_month": "2609",
-            "expiry_inferred": "2026-09-18",
-            "dte_calendar": 32,
-            "open": 2886.0,
-            "high": 2921.2,
-            "low": 2883.4,
-            "close": 2919.2,
-            "settle": 2917.0,
-            "pre_settle": 2890.4,
-            "change_points": 28.799999999999727,
-            "change_pct": 0.009964018820924344,
-            "volume": 28125.0,
-            "open_interest": 67058.0,
-            "oi_change": 280.0,
-            "oi_change_pct": 0.0041929976938512685
-          },
-          "next_contract": {
-            "symbol": "IH2612",
-            "contract_month": "2612",
-            "expiry_inferred": "2026-12-18",
-            "dte_calendar": 123,
-            "open": 2848.2,
-            "high": 2875.6,
-            "low": 2842.2,
-            "close": 2873.6,
-            "settle": 2871.4,
-            "pre_settle": 2848.6,
-            "change_points": 25.0,
-            "change_pct": 0.00877624096047181,
-            "volume": 6282.0,
-            "open_interest": 26069.0,
-            "oi_change": 680.0,
-            "oi_change_pct": 0.026783252589704203
-          },
-          "next_minus_main_points": -45.59999999999991,
-          "annualized_roll_pct_inferred": -0.06265452826154369,
-          "term_structure_signal": "next_below_main",
-          "total_volume": 47030.0,
-          "total_open_interest": 116014.0,
-          "total_oi_change": 605.0,
-          "main_volume_share": 0.5980225388050181,
-          "main_oi_share": 0.5780164462909649,
-          "cash_index_code": "000016",
-          "cash_index_name": "SSE50",
-          "cash_index_close": 2945.41,
-          "cash_index_change_pct": 0.01,
-          "cash_index_turnover_cny": 178915940000.0,
-          "cash_basis_points": -26.210000000000036,
-          "cash_basis_pct": -0.00889859136758551,
-          "annualized_cash_basis_pct_inferred": -0.10149955778652223,
-          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
-          "reference_etf_code": "510050",
-          "reference_etf_close": 3.052,
-          "reference_etf_total_shares": 7081866800.0,
-          "reference_etf_previous_total_shares": 6966666800.0,
-          "reference_etf_share_change": 115200000.0,
-          "reference_etf_share_change_pct": 0.01653588485098785,
-          "reference_etf_estimated_net_creation_redemption_cny": 351590400.0,
-          "reference_etf_flow_method": "daily total-share change * ETF market close"
-        },
-        "IF": {
-          "main_contract": {
-            "symbol": "IF2609",
-            "contract_month": "2609",
-            "expiry_inferred": "2026-09-18",
-            "dte_calendar": 32,
-            "open": 4624.0,
-            "high": 4700.6,
-            "low": 4619.8,
-            "close": 4699.0,
-            "settle": 4693.8,
-            "pre_settle": 4622.8,
-            "change_points": 76.19999999999982,
-            "change_pct": 0.016483516483516442,
-            "volume": 60002.0,
-            "open_interest": 147300.0,
-            "oi_change": 2681.0,
-            "oi_change_pct": 0.01853836632807584
-          },
-          "next_contract": {
-            "symbol": "IF2612",
-            "contract_month": "2612",
-            "expiry_inferred": "2026-12-18",
-            "dte_calendar": 123,
-            "open": 4545.8,
-            "high": 4616.8,
-            "low": 4538.6,
-            "close": 4616.0,
-            "settle": 4611.0,
-            "pre_settle": 4542.8,
-            "change_points": 73.19999999999982,
-            "change_pct": 0.016113410231575198,
-            "volume": 14824.0,
-            "open_interest": 65390.0,
-            "oi_change": 668.0,
-            "oi_change_pct": 0.01032106548005315
-          },
-          "next_minus_main_points": -83.0,
-          "annualized_roll_pct_inferred": -0.0708474330521576,
-          "term_structure_signal": "next_below_main",
-          "total_volume": 103484.0,
-          "total_open_interest": 268813.0,
-          "total_oi_change": 2581.0,
-          "main_volume_share": 0.5798191024699471,
-          "main_oi_share": 0.5479645701658774,
-          "cash_index_code": "000300",
-          "cash_index_name": "CSI300",
-          "cash_index_close": 4741.1,
-          "cash_index_change_pct": 0.0161,
-          "cash_index_turnover_cny": 657601750000.0,
-          "cash_basis_points": -42.100000000000364,
-          "cash_basis_pct": -0.008879795827972487,
-          "annualized_cash_basis_pct_inferred": -0.10128517116281117,
-          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
-          "reference_etf_code": "510300",
-          "reference_etf_close": 4.801,
-          "reference_etf_total_shares": 23501287700.0,
-          "reference_etf_previous_total_shares": 23678587700.0,
-          "reference_etf_share_change": -177300000.0,
-          "reference_etf_share_change_pct": -0.007487777659982652,
-          "reference_etf_estimated_net_creation_redemption_cny": -851217300.0,
-          "reference_etf_flow_method": "daily total-share change * ETF market close"
-        },
-        "IC": {
-          "main_contract": {
-            "symbol": "IC2609",
-            "contract_month": "2609",
-            "expiry_inferred": "2026-09-18",
-            "dte_calendar": 32,
-            "open": 7885.0,
-            "high": 8086.0,
-            "low": 7869.0,
-            "close": 8082.0,
-            "settle": 8067.2,
-            "pre_settle": 7873.4,
-            "change_points": 208.60000000000036,
-            "change_pct": 0.026494271852058878,
-            "volume": 104221.0,
-            "open_interest": 160334.0,
-            "oi_change": -1374.0,
-            "oi_change_pct": -0.008496796695277909
-          },
-          "next_contract": {
-            "symbol": "IC2612",
-            "contract_month": "2612",
-            "expiry_inferred": "2026-12-18",
-            "dte_calendar": 123,
-            "open": 7690.4,
-            "high": 7890.0,
-            "low": 7684.0,
-            "close": 7878.0,
-            "settle": 7873.4,
-            "pre_settle": 7690.0,
-            "change_points": 188.0,
-            "change_pct": 0.024447334200260077,
-            "volume": 28285.0,
-            "open_interest": 79972.0,
-            "oi_change": 534.0,
-            "oi_change_pct": 0.006722223620937083
-          },
-          "next_minus_main_points": -204.0,
-          "annualized_roll_pct_inferred": -0.1012424843159811,
-          "term_structure_signal": "next_below_main",
-          "total_volume": 168148.0,
-          "total_open_interest": 301389.0,
-          "total_oi_change": -2821.0,
-          "main_volume_share": 0.6198170659181198,
-          "main_oi_share": 0.5319835826788635,
-          "cash_index_code": "000905",
-          "cash_index_name": "CSI500",
-          "cash_index_close": 8184.64,
-          "cash_index_change_pct": 0.024300000000000002,
-          "cash_index_turnover_cny": 448608370000.0,
-          "cash_basis_points": -102.64000000000033,
-          "cash_basis_pct": -0.012540563787778122,
-          "annualized_cash_basis_pct_inferred": -0.1430408057043442,
-          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
-          "reference_etf_code": "510500",
-          "reference_etf_close": 8.197,
-          "reference_etf_total_shares": 5092168600.0,
-          "reference_etf_previous_total_shares": 5153368600.0,
-          "reference_etf_share_change": -61200000.0,
-          "reference_etf_share_change_pct": -0.01187572726701521,
-          "reference_etf_estimated_net_creation_redemption_cny": -501656399.99999994,
-          "reference_etf_flow_method": "daily total-share change * ETF market close"
-        },
-        "IM": {
-          "main_contract": {
-            "symbol": "IM2609",
-            "contract_month": "2609",
-            "expiry_inferred": "2026-09-18",
-            "dte_calendar": 32,
-            "open": 7675.0,
-            "high": 7875.0,
-            "low": 7631.4,
-            "close": 7875.0,
-            "settle": 7857.2,
-            "pre_settle": 7665.0,
-            "change_points": 210.0,
-            "change_pct": 0.0273972602739726,
-            "volume": 153569.0,
-            "open_interest": 233965.0,
-            "oi_change": 2658.0,
-            "oi_change_pct": 0.011491221623210712
-          },
-          "next_contract": {
-            "symbol": "IM2612",
-            "contract_month": "2612",
-            "expiry_inferred": "2026-12-18",
-            "dte_calendar": 123,
-            "open": 7474.0,
-            "high": 7659.4,
-            "low": 7423.0,
-            "close": 7657.8,
-            "settle": 7640.0,
-            "pre_settle": 7458.6,
-            "change_points": 199.19999999999982,
-            "change_pct": 0.026707424985922264,
-            "volume": 37645.0,
-            "open_interest": 121129.0,
-            "oi_change": 2621.0,
-            "oi_change_pct": 0.022116650352718804
-          },
-          "next_minus_main_points": -217.19999999999982,
-          "annualized_roll_pct_inferred": -0.11062689691261116,
-          "term_structure_signal": "next_below_main",
-          "total_volume": 249683.0,
-          "total_open_interest": 457807.0,
-          "total_oi_change": 1059.0,
-          "main_volume_share": 0.6150558908696226,
-          "main_oi_share": 0.5110559690000371,
-          "cash_index_code": "000852",
-          "cash_index_name": "CSI1000",
-          "cash_index_close": 7968.38,
-          "cash_index_change_pct": 0.0256,
-          "cash_index_turnover_cny": 523862480000.0,
-          "cash_basis_points": -93.38000000000011,
-          "cash_basis_pct": -0.011718818630637609,
-          "annualized_cash_basis_pct_inferred": -0.13366777500571023,
-          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
-          "reference_etf_code": "512100",
-          "reference_etf_close": 3.225,
-          "reference_etf_total_shares": 6665217600.0,
-          "reference_etf_previous_total_shares": 6887217600.0,
-          "reference_etf_share_change": -222000000.0,
-          "reference_etf_share_change_pct": -0.03223362653736975,
-          "reference_etf_estimated_net_creation_redemption_cny": -715950000.0,
-          "reference_etf_flow_method": "daily total-share change * ETF market close"
-        }
-      },
-      "futures_option_linkage": {
-        "IH": {
-          "direct_option_product": "HO",
-          "direct_option_available": true,
-          "matched_option_symbol": "HO2609",
-          "matched_option_expiry": "2026-09-18",
-          "option_forward": 2919.891852163528,
-          "future_minus_option_forward_points": -0.6918521635279831,
-          "future_minus_option_forward_pct": -0.00023694444813610036,
-          "linkage_status": null,
-          "proxy_option_products": null,
-          "proxy_warning": null
-        },
-        "IF": {
-          "direct_option_product": "IO",
-          "direct_option_available": true,
-          "matched_option_symbol": "IO2609",
-          "matched_option_expiry": "2026-09-18",
-          "option_forward": 4701.4047154574855,
-          "future_minus_option_forward_points": -2.4047154574855085,
-          "future_minus_option_forward_pct": -0.0005114887151874373,
-          "linkage_status": null,
-          "proxy_option_products": null,
-          "proxy_warning": null
-        },
-        "IC": {
-          "direct_option_product": null,
-          "direct_option_available": false,
-          "matched_option_symbol": null,
-          "matched_option_expiry": null,
-          "option_forward": null,
-          "future_minus_option_forward_points": null,
-          "future_minus_option_forward_pct": null,
-          "linkage_status": "no direct CFFEX CSI 500 index option",
-          "proxy_option_products": [
-            "MO",
-            "IO"
-          ],
-          "proxy_warning": "MO/IO and any CSI 500 ETF options are cross-sectional volatility proxies, not one-to-one IC hedges"
-        },
-        "IM": {
-          "direct_option_product": "MO",
-          "direct_option_available": true,
-          "matched_option_symbol": "MO2609",
-          "matched_option_expiry": "2026-09-18",
-          "option_forward": 7870.887421796141,
-          "future_minus_option_forward_points": 4.112578203858902,
-          "future_minus_option_forward_pct": 0.0005225050217933887,
-          "linkage_status": null,
-          "proxy_option_products": null,
-          "proxy_warning": null
-        }
-      }
-    },
     {
       "date": "2026-08-18",
       "generated_at": "2026-08-18T17:19:23.358981+08:00",
       "data_fresh": true,
-      "previous_date": "2026-08-17",
+      "previous_date": null,
       "data_quality": {
         "record_origin": "scheduled_eod",
         "option_price_basis": "cffex_official_settlement_fallback_close",
@@ -48601,6 +47791,816 @@
           "option_forward": 6169.828690826478,
           "future_minus_option_forward_points": 2.171309173521877,
           "future_minus_option_forward_pct": 0.00035192373764773356,
+          "linkage_status": null,
+          "proxy_option_products": null,
+          "proxy_warning": null
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09T17:20:41.502829+08:00",
+      "data_fresh": true,
+      "previous_date": "2026-12-08",
+      "data_quality": {
+        "record_origin": "scheduled_eod",
+        "option_price_basis": "cffex_official_settlement_fallback_close",
+        "option_chain": "ok",
+        "volume": "ok",
+        "official_eod_status": "ok",
+        "freshness": "fresh",
+        "freshness_method": "CFFEX official daily CSV existence and HO/IO/MO option rows",
+        "official_quote_matches": 764,
+        "total_chain_quotes": 764,
+        "official_quote_match_coverage": 1.0,
+        "futures_status": "ok",
+        "futures_records": 16,
+        "errors": []
+      },
+      "options": {
+        "HO": {
+          "expiries": [
+            {
+              "tenor_rank": 1,
+              "symbol": "HO2612",
+              "expiry": "2026-12-18",
+              "dte_calendar": 9,
+              "forward": 2808.677167694516,
+              "metrics": {
+                "atm_iv": 0.12890002490309188,
+                "call25_iv": 0.12974678621260455,
+                "put25_iv": 0.14639488798089584,
+                "call10_iv": 0.14568583799072243,
+                "put10_iv": 0.16891314018674752,
+                "rr25": -0.01664810176829129,
+                "bf25": 0.009170812193658312,
+                "call_oi": 28980.0,
+                "put_oi": 19564.0,
+                "pcr_oi": 0.6750862663906142,
+                "call_volume": 10933.0,
+                "put_volume": 5746.0,
+                "pcr_volume": 0.525564803804994,
+                "call_oi_change": 152.0,
+                "put_oi_change": 313.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 2800.0,
+                    "abs_gamma_1pct": 348687987.8974117
+                  },
+                  {
+                    "strike": 2850.0,
+                    "abs_gamma_1pct": 288148841.2225521
+                  },
+                  {
+                    "strike": 2750.0,
+                    "abs_gamma_1pct": 133172313.36488913
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 2,
+              "symbol": "HO2701",
+              "expiry": "2027-01-15",
+              "dte_calendar": 37,
+              "forward": 2784.8809066625863,
+              "metrics": {
+                "atm_iv": 0.13674952194371726,
+                "call25_iv": 0.13650477546404444,
+                "put25_iv": 0.13779535355316896,
+                "call10_iv": 0.14901953265592313,
+                "put10_iv": 0.15540503261607988,
+                "rr25": -0.0012905780891245278,
+                "bf25": 0.0004005425648894445,
+                "call_oi": 5888.0,
+                "put_oi": 5326.0,
+                "pcr_oi": 0.9045516304347826,
+                "call_volume": 1077.0,
+                "put_volume": 865.0,
+                "pcr_volume": 0.8031569173630455,
+                "call_oi_change": 241.0,
+                "put_oi_change": 289.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 2800.0,
+                    "abs_gamma_1pct": 37771148.447205335
+                  },
+                  {
+                    "strike": 2750.0,
+                    "abs_gamma_1pct": 28758691.03015372
+                  },
+                  {
+                    "strike": 2850.0,
+                    "abs_gamma_1pct": 25866508.932627432
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 3,
+              "symbol": "HO2702",
+              "expiry": "2027-02-19",
+              "dte_calendar": 72,
+              "forward": 2761.52951740177,
+              "metrics": {
+                "atm_iv": 0.13258243351455043,
+                "call25_iv": 0.13787188427025002,
+                "put25_iv": 0.13555227374321688,
+                "call10_iv": 0.14738721232938642,
+                "put10_iv": 0.1419913954160502,
+                "rr25": 0.002319610527033139,
+                "bf25": 0.004129645492183004,
+                "call_oi": 1152.0,
+                "put_oi": 774.0,
+                "pcr_oi": 0.671875,
+                "call_volume": 340.0,
+                "put_volume": 149.0,
+                "pcr_volume": 0.43823529411764706,
+                "call_oi_change": 115.0,
+                "put_oi_change": 20.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 2700.0,
+                    "abs_gamma_1pct": 10298598.670349574
+                  },
+                  {
+                    "strike": 2800.0,
+                    "abs_gamma_1pct": 4723296.4806954935
+                  },
+                  {
+                    "strike": 2650.0,
+                    "abs_gamma_1pct": 2176217.8078907193
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 4,
+              "symbol": "HO2703",
+              "expiry": "2027-03-19",
+              "dte_calendar": 100,
+              "forward": 2739.92326906958,
+              "metrics": {
+                "atm_iv": 0.14134514627425782,
+                "call25_iv": 0.14221802314311344,
+                "put25_iv": 0.14207594331614531,
+                "call10_iv": 0.15928028961315654,
+                "put10_iv": 0.15333182476282955,
+                "rr25": 0.00014207982696812227,
+                "bf25": 0.0008018369553715599,
+                "call_oi": 5833.0,
+                "put_oi": 5139.0,
+                "pcr_oi": 0.8810217726727242,
+                "call_volume": 273.0,
+                "put_volume": 53.0,
+                "pcr_volume": 0.19413919413919414,
+                "call_oi_change": 54.0,
+                "put_oi_change": -1.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 2800.0,
+                    "abs_gamma_1pct": 18355826.13214956
+                  },
+                  {
+                    "strike": 2900.0,
+                    "abs_gamma_1pct": 14110657.602639262
+                  },
+                  {
+                    "strike": 2700.0,
+                    "abs_gamma_1pct": 13747188.217666265
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "IO": {
+          "expiries": [
+            {
+              "tenor_rank": 1,
+              "symbol": "IO2612",
+              "expiry": "2026-12-18",
+              "dte_calendar": 9,
+              "forward": 3975.9356319326666,
+              "metrics": {
+                "atm_iv": 0.17725032068891378,
+                "call25_iv": 0.18232003579198813,
+                "put25_iv": 0.1831640740294563,
+                "call10_iv": 0.20719225654241608,
+                "put10_iv": 0.20581419446052002,
+                "rr25": -0.0008440382374681754,
+                "bf25": 0.005491734221808431,
+                "call_oi": 90863.0,
+                "put_oi": 49827.0,
+                "pcr_oi": 0.5483750261382521,
+                "call_volume": 35758.0,
+                "put_volume": 25233.0,
+                "pcr_volume": 0.7056602718272834,
+                "call_oi_change": 806.0,
+                "put_oi_change": -1365.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 4000.0,
+                    "abs_gamma_1pct": 761361781.8153942
+                  },
+                  {
+                    "strike": 4100.0,
+                    "abs_gamma_1pct": 594954764.7733709
+                  },
+                  {
+                    "strike": 4050.0,
+                    "abs_gamma_1pct": 392039796.8012331
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 2,
+              "symbol": "IO2701",
+              "expiry": "2027-01-15",
+              "dte_calendar": 37,
+              "forward": 3951.298093814425,
+              "metrics": {
+                "atm_iv": 0.1814448587108251,
+                "call25_iv": 0.18742290970547426,
+                "put25_iv": 0.18537923561306963,
+                "call10_iv": 0.2061590340534664,
+                "put10_iv": 0.20124510394070377,
+                "rr25": 0.002043674092404635,
+                "bf25": 0.004956213948446836,
+                "call_oi": 22459.0,
+                "put_oi": 14158.0,
+                "pcr_oi": 0.6303931608709203,
+                "call_volume": 8067.0,
+                "put_volume": 4277.0,
+                "pcr_volume": 0.5301847031114417,
+                "call_oi_change": 2048.0,
+                "put_oi_change": 972.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 4000.0,
+                    "abs_gamma_1pct": 111920185.280577
+                  },
+                  {
+                    "strike": 4100.0,
+                    "abs_gamma_1pct": 77902157.59492087
+                  },
+                  {
+                    "strike": 3900.0,
+                    "abs_gamma_1pct": 61496753.5954154
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 3,
+              "symbol": "IO2702",
+              "expiry": "2027-02-19",
+              "dte_calendar": 72,
+              "forward": 3927.725094276921,
+              "metrics": {
+                "atm_iv": 0.17505038381028065,
+                "call25_iv": 0.18061179817592052,
+                "put25_iv": 0.17905160177406315,
+                "call10_iv": 0.19706140723934656,
+                "put10_iv": 0.19343858709457076,
+                "rr25": 0.0015601964018573666,
+                "bf25": 0.004781316164711169,
+                "call_oi": 1935.0,
+                "put_oi": 2289.0,
+                "pcr_oi": 1.1829457364341085,
+                "call_volume": 309.0,
+                "put_volume": 402.0,
+                "pcr_volume": 1.3009708737864079,
+                "call_oi_change": 30.0,
+                "put_oi_change": 49.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 3800.0,
+                    "abs_gamma_1pct": 5855728.890912129
+                  },
+                  {
+                    "strike": 4000.0,
+                    "abs_gamma_1pct": 5081403.420963152
+                  },
+                  {
+                    "strike": 3900.0,
+                    "abs_gamma_1pct": 4953124.64427534
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 4,
+              "symbol": "IO2703",
+              "expiry": "2027-03-19",
+              "dte_calendar": 100,
+              "forward": 3904.237610349268,
+              "metrics": {
+                "atm_iv": 0.18058901747430112,
+                "call25_iv": 0.19215069621710387,
+                "put25_iv": 0.1834541083919727,
+                "call10_iv": 0.20940020834570713,
+                "put10_iv": 0.18916226475185405,
+                "rr25": 0.008696587825131163,
+                "bf25": 0.007213384830237174,
+                "call_oi": 23862.0,
+                "put_oi": 17062.0,
+                "pcr_oi": 0.7150280781158327,
+                "call_volume": 1631.0,
+                "put_volume": 703.0,
+                "pcr_volume": 0.431023911710607,
+                "call_oi_change": 145.0,
+                "put_oi_change": 55.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 4100.0,
+                    "abs_gamma_1pct": 72971036.08215383
+                  },
+                  {
+                    "strike": 4000.0,
+                    "abs_gamma_1pct": 56842589.2987044
+                  },
+                  {
+                    "strike": 4200.0,
+                    "abs_gamma_1pct": 55122914.55251193
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "MO": {
+          "expiries": [
+            {
+              "tenor_rank": 1,
+              "symbol": "MO2612",
+              "expiry": "2026-12-18",
+              "dte_calendar": 9,
+              "forward": 6098.83654922444,
+              "metrics": {
+                "atm_iv": 0.37863202733663415,
+                "call25_iv": 0.38993005484697024,
+                "put25_iv": 0.3984365451605629,
+                "call10_iv": 0.3986652033667919,
+                "put10_iv": 0.45455149922048693,
+                "rr25": -0.008506490313592685,
+                "bf25": 0.01555127266713241,
+                "call_oi": 168729.0,
+                "put_oi": 116498.0,
+                "pcr_oi": 0.6904444404933354,
+                "call_volume": 201893.0,
+                "put_volume": 182987.0,
+                "pcr_volume": 0.9063563372677607,
+                "call_oi_change": 4160.0,
+                "put_oi_change": -1581.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 6200.0,
+                    "abs_gamma_1pct": 645472783.4196513
+                  },
+                  {
+                    "strike": 6000.0,
+                    "abs_gamma_1pct": 607785120.5587043
+                  },
+                  {
+                    "strike": 6500.0,
+                    "abs_gamma_1pct": 499111184.8963559
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 2,
+              "symbol": "MO2701",
+              "expiry": "2027-01-15",
+              "dte_calendar": 37,
+              "forward": 6044.459794879642,
+              "metrics": {
+                "atm_iv": 0.36382493801831095,
+                "call25_iv": 0.3461588749314928,
+                "put25_iv": 0.39264306661866594,
+                "call10_iv": 0.3524741029432554,
+                "put10_iv": 0.4418705052945333,
+                "rr25": -0.04648419168717316,
+                "bf25": 0.005576032756768434,
+                "call_oi": 38976.0,
+                "put_oi": 37121.0,
+                "pcr_oi": 0.9524066091954023,
+                "call_volume": 34009.0,
+                "put_volume": 26935.0,
+                "pcr_volume": 0.7919962362903937,
+                "call_oi_change": 3457.0,
+                "put_oi_change": 2025.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 6000.0,
+                    "abs_gamma_1pct": 107293196.11912927
+                  },
+                  {
+                    "strike": 6500.0,
+                    "abs_gamma_1pct": 100078497.69880077
+                  },
+                  {
+                    "strike": 6200.0,
+                    "abs_gamma_1pct": 86806058.34786773
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 3,
+              "symbol": "MO2702",
+              "expiry": "2027-02-19",
+              "dte_calendar": 72,
+              "forward": 5999.685429852957,
+              "metrics": {
+                "atm_iv": 0.3321422589158691,
+                "call25_iv": 0.31791229541753413,
+                "put25_iv": 0.3614132330640083,
+                "call10_iv": 0.32094178621075437,
+                "put10_iv": 0.4007835606364406,
+                "rr25": -0.04350093764647417,
+                "bf25": 0.007520505324902116,
+                "call_oi": 3099.0,
+                "put_oi": 7282.0,
+                "pcr_oi": 2.349790254920942,
+                "call_volume": 1734.0,
+                "put_volume": 2630.0,
+                "pcr_volume": 1.516724336793541,
+                "call_oi_change": 253.0,
+                "put_oi_change": 694.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 5000.0,
+                    "abs_gamma_1pct": 11616205.858287746
+                  },
+                  {
+                    "strike": 6100.0,
+                    "abs_gamma_1pct": 10289315.718811523
+                  },
+                  {
+                    "strike": 5200.0,
+                    "abs_gamma_1pct": 8314908.751000772
+                  }
+                ]
+              }
+            },
+            {
+              "tenor_rank": 4,
+              "symbol": "MO2703",
+              "expiry": "2027-03-19",
+              "dte_calendar": 100,
+              "forward": 5943.408371383724,
+              "metrics": {
+                "atm_iv": 0.3252861994059183,
+                "call25_iv": 0.30966589495133745,
+                "put25_iv": 0.35053169032599746,
+                "call10_iv": 0.318411185205938,
+                "put10_iv": 0.3749859255416418,
+                "rr25": -0.04086579537466001,
+                "bf25": 0.004812593232749185,
+                "call_oi": 46357.0,
+                "put_oi": 25223.0,
+                "pcr_oi": 0.5441033716590806,
+                "call_volume": 4737.0,
+                "put_volume": 2709.0,
+                "pcr_volume": 0.5718809373020899,
+                "call_oi_change": 619.0,
+                "put_oi_change": 234.0,
+                "volume_oi_coverage": 1.0,
+                "gamma_peaks": [
+                  {
+                    "strike": 6600.0,
+                    "abs_gamma_1pct": 76719472.60464273
+                  },
+                  {
+                    "strike": 6400.0,
+                    "abs_gamma_1pct": 66482128.4074447
+                  },
+                  {
+                    "strike": 6200.0,
+                    "abs_gamma_1pct": 62842166.76565965
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "futures": {
+        "IH": {
+          "main_contract": {
+            "symbol": "IH2612",
+            "contract_month": "2612",
+            "expiry_inferred": "2026-12-18",
+            "dte_calendar": 9,
+            "open": 2804.0,
+            "high": 2813.2,
+            "low": 2796.4,
+            "close": 2809.6,
+            "settle": 2809.4,
+            "pre_settle": 2809.6,
+            "change_points": 0.0,
+            "change_pct": 0.0,
+            "volume": 25777.0,
+            "open_interest": 50060.0,
+            "oi_change": -2355.0,
+            "oi_change_pct": -0.04492988648287704
+          },
+          "next_contract": {
+            "symbol": "IH2701",
+            "contract_month": "2701",
+            "expiry_inferred": "2027-01-15",
+            "dte_calendar": 37,
+            "open": 2774.4,
+            "high": 2788.0,
+            "low": 2773.8,
+            "close": 2783.4,
+            "settle": 2783.2,
+            "pre_settle": 2784.4,
+            "change_points": -1.0,
+            "change_pct": -0.00035914380117799165,
+            "volume": 2098.0,
+            "open_interest": 6214.0,
+            "oi_change": 137.0,
+            "oi_change_pct": 0.022544018430146452
+          },
+          "next_minus_main_points": -26.199999999999818,
+          "annualized_roll_pct_inferred": -0.12156026277253473,
+          "term_structure_signal": "next_below_main",
+          "total_volume": 39298.0,
+          "total_open_interest": 102762.0,
+          "total_oi_change": -1664.0,
+          "main_volume_share": 0.6559366888900199,
+          "main_oi_share": 0.48714505361904203,
+          "cash_index_code": "000016",
+          "cash_index_name": "SSE50",
+          "cash_index_close": 2823.69,
+          "cash_index_change_pct": 0.0012,
+          "cash_index_turnover_cny": 120437470000.0,
+          "cash_basis_points": -14.090000000000146,
+          "cash_basis_pct": -0.004989924531375663,
+          "annualized_cash_basis_pct_inferred": -0.2023691615502352,
+          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
+          "reference_etf_code": "510050",
+          "reference_etf_close": 2.891,
+          "reference_etf_total_shares": 24921666800.0,
+          "reference_etf_previous_total_shares": 25213266800.0,
+          "reference_etf_share_change": -291600000.0,
+          "reference_etf_share_change_pct": -0.011565339878924377,
+          "reference_etf_estimated_net_creation_redemption_cny": -843015600.0,
+          "reference_etf_flow_method": "daily total-share change * ETF market close"
+        },
+        "IF": {
+          "main_contract": {
+            "symbol": "IF2612",
+            "contract_month": "2612",
+            "expiry_inferred": "2026-12-18",
+            "dte_calendar": 9,
+            "open": 3978.8,
+            "high": 3988.4,
+            "low": 3960.0,
+            "close": 3974.8,
+            "settle": 3980.4,
+            "pre_settle": 3998.8,
+            "change_points": -24.0,
+            "change_pct": -0.006001800540162049,
+            "volume": 50768.0,
+            "open_interest": 122550.0,
+            "oi_change": -7557.0,
+            "oi_change_pct": -0.05808296248472411
+          },
+          "next_contract": {
+            "symbol": "IF2701",
+            "contract_month": "2701",
+            "expiry_inferred": "2027-01-15",
+            "dte_calendar": 37,
+            "open": 3954.0,
+            "high": 3959.8,
+            "low": 3930.2,
+            "close": 3946.8,
+            "settle": 3952.6,
+            "pre_settle": 3969.6,
+            "change_points": -22.799999999999727,
+            "change_pct": -0.005743651753325203,
+            "volume": 6499.0,
+            "open_interest": 22033.0,
+            "oi_change": 542.0,
+            "oi_change_pct": 0.025219859476059744
+          },
+          "next_minus_main_points": -28.0,
+          "annualized_roll_pct_inferred": -0.09182851967394619,
+          "term_structure_signal": "next_below_main",
+          "total_volume": 82263.0,
+          "total_open_interest": 292709.0,
+          "total_oi_change": -5228.0,
+          "main_volume_share": 0.6171425792883799,
+          "main_oi_share": 0.4186752030173312,
+          "cash_index_code": "000300",
+          "cash_index_name": "CSI300",
+          "cash_index_close": 3995.85,
+          "cash_index_change_pct": -0.0045000000000000005,
+          "cash_index_turnover_cny": 362830240000.0,
+          "cash_basis_points": -21.049999999999727,
+          "cash_basis_pct": -0.005267965514220936,
+          "annualized_cash_basis_pct_inferred": -0.21364526807673795,
+          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
+          "reference_etf_code": "510300",
+          "reference_etf_close": 4.069,
+          "reference_etf_total_shares": 59453587700.0,
+          "reference_etf_previous_total_shares": 59671387700.0,
+          "reference_etf_share_change": -217800000.0,
+          "reference_etf_share_change_pct": -0.003649990529715802,
+          "reference_etf_estimated_net_creation_redemption_cny": -886228200.0,
+          "reference_etf_flow_method": "daily total-share change * ETF market close"
+        },
+        "IC": {
+          "main_contract": {
+            "symbol": "IC2612",
+            "contract_month": "2612",
+            "expiry_inferred": "2026-12-18",
+            "dte_calendar": 9,
+            "open": 6467.0,
+            "high": 6508.8,
+            "low": 6390.2,
+            "close": 6475.0,
+            "settle": 6479.6,
+            "pre_settle": 6494.6,
+            "change_points": -19.600000000000364,
+            "change_pct": -0.003017891787023121,
+            "volume": 95158.0,
+            "open_interest": 130454.0,
+            "oi_change": -10893.0,
+            "oi_change_pct": -0.07706566110352536
+          },
+          "next_contract": {
+            "symbol": "IC2701",
+            "contract_month": "2701",
+            "expiry_inferred": "2027-01-15",
+            "dte_calendar": 37,
+            "open": 6428.0,
+            "high": 6443.0,
+            "low": 6325.0,
+            "close": 6414.4,
+            "settle": 6415.4,
+            "pre_settle": 6429.4,
+            "change_points": -15.0,
+            "change_pct": -0.0023330326313497373,
+            "volume": 9878.0,
+            "open_interest": 18529.0,
+            "oi_change": 477.0,
+            "oi_change_pct": 0.026423664967870596
+          },
+          "next_minus_main_points": -60.600000000000364,
+          "annualized_roll_pct_inferred": -0.12200220628792081,
+          "term_structure_signal": "next_below_main",
+          "total_volume": 160841.0,
+          "total_open_interest": 293407.0,
+          "total_oi_change": -9955.0,
+          "main_volume_share": 0.5916277566043484,
+          "main_oi_share": 0.44461788573551414,
+          "cash_index_code": "000905",
+          "cash_index_name": "CSI500",
+          "cash_index_close": 6494.16,
+          "cash_index_change_pct": -0.0045000000000000005,
+          "cash_index_turnover_cny": 262369090000.0,
+          "cash_basis_points": -19.159999999999854,
+          "cash_basis_pct": -0.002950343077472661,
+          "annualized_cash_basis_pct_inferred": -0.11965280258639124,
+          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
+          "reference_etf_code": "510500",
+          "reference_etf_close": 6.532,
+          "reference_etf_total_shares": 14578168600.0,
+          "reference_etf_previous_total_shares": 14471768600.0,
+          "reference_etf_share_change": 106400000.0,
+          "reference_etf_share_change_pct": 0.007352245806362603,
+          "reference_etf_estimated_net_creation_redemption_cny": 695004800.0,
+          "reference_etf_flow_method": "daily total-share change * ETF market close"
+        },
+        "IM": {
+          "main_contract": {
+            "symbol": "IM2612",
+            "contract_month": "2612",
+            "expiry_inferred": "2026-12-18",
+            "dte_calendar": 9,
+            "open": 6123.0,
+            "high": 6162.0,
+            "low": 6021.4,
+            "close": 6104.6,
+            "settle": 6114.2,
+            "pre_settle": 6156.0,
+            "change_points": -51.399999999999636,
+            "change_pct": -0.008349577647823203,
+            "volume": 212011.0,
+            "open_interest": 226135.0,
+            "oi_change": -24401.0,
+            "oi_change_pct": -0.09739518472395185
+          },
+          "next_contract": {
+            "symbol": "IM2701",
+            "contract_month": "2701",
+            "expiry_inferred": "2027-01-15",
+            "dte_calendar": 37,
+            "open": 6102.0,
+            "high": 6104.0,
+            "low": 5969.0,
+            "close": 6044.8,
+            "settle": 6055.6,
+            "pre_settle": 6096.2,
+            "change_points": -51.399999999999636,
+            "change_pct": -0.00843148190676153,
+            "volume": 24528.0,
+            "open_interest": 37486.0,
+            "oi_change": 526.0,
+            "oi_change_pct": 0.014231601731601732
+          },
+          "next_minus_main_points": -59.80000000000018,
+          "annualized_roll_pct_inferred": -0.1276964443674797,
+          "term_structure_signal": "next_below_main",
+          "total_volume": 369149.0,
+          "total_open_interest": 525577.0,
+          "total_oi_change": -21832.0,
+          "main_volume_share": 0.574323647091012,
+          "main_oi_share": 0.43026045660293355,
+          "cash_index_code": "000852",
+          "cash_index_name": "CSI1000",
+          "cash_index_close": 6115.92,
+          "cash_index_change_pct": -0.0096,
+          "cash_index_turnover_cny": 274847680000.0,
+          "cash_basis_points": -11.319999999999709,
+          "cash_basis_pct": -0.001850907140708137,
+          "annualized_cash_basis_pct_inferred": -0.07506456737316333,
+          "cash_basis_note": "main future close minus cash-index close; annualization uses calendar DTE and is not dividend/carry adjusted",
+          "reference_etf_code": "512100",
+          "reference_etf_close": 2.491,
+          "reference_etf_total_shares": 34061217600.0,
+          "reference_etf_previous_total_shares": 33159217600.0,
+          "reference_etf_share_change": 902000000.0,
+          "reference_etf_share_change_pct": 0.027202089352072047,
+          "reference_etf_estimated_net_creation_redemption_cny": 2246882000.0,
+          "reference_etf_flow_method": "daily total-share change * ETF market close"
+        }
+      },
+      "futures_option_linkage": {
+        "IH": {
+          "direct_option_product": "HO",
+          "direct_option_available": true,
+          "matched_option_symbol": "HO2612",
+          "matched_option_expiry": "2026-12-18",
+          "option_forward": 2808.677167694516,
+          "future_minus_option_forward_points": 0.9228323054840075,
+          "future_minus_option_forward_pct": 0.0003285647478814763,
+          "linkage_status": null,
+          "proxy_option_products": null,
+          "proxy_warning": null
+        },
+        "IF": {
+          "direct_option_product": "IO",
+          "direct_option_available": true,
+          "matched_option_symbol": "IO2612",
+          "matched_option_expiry": "2026-12-18",
+          "option_forward": 3975.9356319326666,
+          "future_minus_option_forward_points": -1.1356319326664561,
+          "future_minus_option_forward_pct": -0.00028562633749541755,
+          "linkage_status": null,
+          "proxy_option_products": null,
+          "proxy_warning": null
+        },
+        "IC": {
+          "direct_option_product": null,
+          "direct_option_available": false,
+          "matched_option_symbol": null,
+          "matched_option_expiry": null,
+          "option_forward": null,
+          "future_minus_option_forward_points": null,
+          "future_minus_option_forward_pct": null,
+          "linkage_status": "no direct CFFEX CSI 500 index option",
+          "proxy_option_products": [
+            "MO",
+            "IO"
+          ],
+          "proxy_warning": "MO/IO and any CSI 500 ETF options are cross-sectional volatility proxies, not one-to-one IC hedges"
+        },
+        "IM": {
+          "direct_option_product": "MO",
+          "direct_option_available": true,
+          "matched_option_symbol": "MO2612",
+          "matched_option_expiry": "2026-12-18",
+          "option_forward": 6098.83654922444,
+          "future_minus_option_forward_points": 5.763450775560159,
+          "future_minus_option_forward_pct": 0.0009450082370699161,
           "linkage_status": null,
           "proxy_option_products": null,
           "proxy_warning": null
