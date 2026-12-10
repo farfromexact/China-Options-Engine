@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-12-09",
-  "trade_date": "2026-12-09",
-  "generated_at": "2026-12-09T17:21:02.614775+08:00",
-  "data_fresh": true,
+  "run_date": "2026-12-10",
+  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-10T17:20:00.270677+08:00",
+  "data_fresh": false,
   "cffex_eod": {
     "status": "ok",
-    "trade_date": "20261209",
-    "source": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/09/20261209_1.csv",
+    "trade_date": "20261210",
+    "source": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/10/20261210_1.csv",
     "records": 764,
     "header": [
       "合约代码",
@@ -36,32 +36,24 @@
       "HO2612-C-2800",
       "HO2612-C-2850"
     ],
-    "requested_trade_date": "2026-12-09",
-    "resolved_trade_date": "2026-12-09"
+    "requested_trade_date": "2026-12-10",
+    "resolved_trade_date": "2026-12-10",
+    "coverage": 0.7591623036649214,
+    "minimum_coverage": 0.95,
+    "missing_active_symbols": 184,
+    "missing_active_sample": [
+      "MO2612C10000",
+      "MO2612C4950",
+      "MO2612C5000",
+      "MO2612C5100",
+      "MO2612C5200",
+      "MO2612C5300",
+      "MO2612C5400",
+      "MO2612C5500",
+      "MO2612C5600",
+      "MO2612C5700"
+    ]
   },
-  "official_quote_matches": 764,
-  "total_chain_quotes": 764,
-  "official_quote_match_coverage": 1.0,
-  "official_unmatched_active_symbols": 0,
-  "official_unmatched_active_sample": [],
-  "futures_linkage": {
-    "status": "ok",
-    "run_date": "2026-12-09",
-    "trade_date": "2026-12-09",
-    "records": 16,
-    "products": [
-      "IH",
-      "IF",
-      "IC",
-      "IM"
-    ],
-    "direct_pairs": {
-      "IH": "HO",
-      "IF": "IO",
-      "IM": "MO"
-    },
-    "IC_note": "no direct CFFEX CSI 500 index option; proxy only",
-    "cash_market_status": "ok",
-    "cash_market_errors": []
-  }
+  "restored_latest_date": "2026-12-09",
+  "failure_kind": "insufficient_chain_coverage"
 }
