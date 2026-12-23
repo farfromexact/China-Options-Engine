@@ -1,8 +1,10 @@
 {
-  "run_date": "2026-12-22",
+  "run_date": "2026-12-23",
   "trade_date": "2026-12-22",
-  "generated_at": "2026-12-22T17:28:56.154187+08:00",
+  "generated_at": "2026-12-23T17:14:16.705857+08:00",
   "data_fresh": true,
+  "published": false,
+  "outcome": "already_current",
   "cffex_eod": {
     "status": "ok",
     "trade_date": "20261222",
@@ -39,34 +41,11 @@
     "requested_trade_date": "2026-12-22",
     "resolved_trade_date": "2026-12-22"
   },
-  "official_quote_matches": 664,
-  "total_chain_quotes": 664,
-  "official_quote_match_coverage": 0.9940119760479041,
-  "official_unmatched_active_symbols": 4,
-  "official_unmatched_active_sample": [
-    "HO2703C2475",
-    "HO2703C2950",
-    "HO2703P2475",
-    "HO2703P2950"
-  ],
+  "restored_latest_date": "2026-12-22",
   "futures_linkage": {
-    "status": "ok",
-    "run_date": "2026-12-22",
-    "trade_date": "2026-12-22",
-    "records": 16,
-    "products": [
-      "IH",
-      "IF",
-      "IC",
-      "IM"
-    ],
-    "direct_pairs": {
-      "IH": "HO",
-      "IF": "IO",
-      "IM": "MO"
-    },
-    "IC_note": "no direct CFFEX CSI 500 index option; proxy only",
-    "cash_market_status": "ok",
-    "cash_market_errors": []
+    "status": "skipped",
+    "reason": "EOD did not publish a new snapshot",
+    "run_date": "2026-12-23",
+    "snapshot_date": "2026-12-22"
   }
 }
