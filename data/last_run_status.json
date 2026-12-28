@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-12-25",
-  "trade_date": "2026-12-25",
-  "generated_at": "2026-12-25T17:18:31.768007+08:00",
+  "run_date": "2026-12-28",
+  "trade_date": "2026-12-28",
+  "generated_at": "2026-12-28T17:21:53.337184+08:00",
   "data_fresh": true,
   "cffex_eod": {
     "status": "ok",
-    "trade_date": "20261225",
-    "source": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/25/20261225_1.csv",
+    "trade_date": "20261228",
+    "source": "http://www.cffex.com.cn/sj/hqsj/rtj/202612/28/20261228_1.csv",
     "records": 672,
     "header": [
       "合约代码",
@@ -36,8 +36,8 @@
       "HO2701-C-2800",
       "HO2701-C-2850"
     ],
-    "requested_trade_date": "2026-12-25",
-    "resolved_trade_date": "2026-12-25"
+    "requested_trade_date": "2026-12-28",
+    "resolved_trade_date": "2026-12-28"
   },
   "official_quote_matches": 672,
   "total_chain_quotes": 672,
@@ -46,8 +46,8 @@
   "official_unmatched_active_sample": [],
   "futures_linkage": {
     "status": "ok",
-    "run_date": "2026-12-25",
-    "trade_date": "2026-12-25",
+    "run_date": "2026-12-28",
+    "trade_date": "2026-12-28",
     "records": 16,
     "products": [
       "IH",
